@@ -236,9 +236,10 @@ button{color:inherit}
 }
 .hero-title{
   margin-top:22px;
-  font-size:clamp(42px,5.05vw,76px); line-height:.995; font-weight:700; letter-spacing:-.028em;
+  font-size:clamp(42px,5.05vw,70px); line-height:.995; font-weight:700; letter-spacing:-.028em;
   color:var(--navy);
 }
+.hero-grid > *{min-width:0}
 .hero-lead{
   margin-top:26px; max-width:555px;
   color:var(--slate); font-size:clamp(17px,1.55vw,21px); line-height:1.56;
@@ -589,7 +590,7 @@ button{color:inherit}
   .footer-demo{text-align:left}
 }
 @media (max-width:400px){
-  .hero-title{font-size:38px}
+  .hero-title{font-size:clamp(32px,9.8vw,38px)}
   .hero-actions .btn{font-size:16px; padding:15px 16px}
   .proof-item strong{font-size:24px}
   .proof-item{padding-left:10px}
