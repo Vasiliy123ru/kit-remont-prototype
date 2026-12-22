@@ -81,6 +81,20 @@
     revealNodes.forEach(function (node) { node.classList.add('is-visible'); });
   }
 
+  /* ── Сравнение «до / после» ─────────────────────────────── */
+  var compareRange = doc.getElementById('compare-range');
+  var compareStage = doc.getElementById('compare-stage');
+  if (compareRange && compareStage) {
+    var syncCompare = function () {
+      var v = Math.max(0, Math.min(100, parseFloat(compareRange.value) || 0));
+      compareStage.style.setProperty('--pos', v + '%');
+      compareRange.setAttribute('aria-valuetext', Math.round(v) + ' процентов — после ремонта');
+    };
+    compareRange.addEventListener('input', syncCompare);
+    compareRange.addEventListener('change', syncCompare);
+    syncCompare();
+  }
+
   /* ── Форма заявки (демо) ────────────────────────────────── */
   var form = doc.getElementById('lead-form');
   var formSuccess = doc.getElementById('form-success');
