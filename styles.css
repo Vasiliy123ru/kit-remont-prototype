@@ -249,7 +249,6 @@ button{color:inherit}
   color:var(--slate); font-size:clamp(17px,1.55vw,21px); line-height:1.56;
 }
 .hero-actions{display:flex; align-items:center; flex-wrap:wrap; gap:18px 28px; margin-top:34px}
-.hero-note{margin-top:18px; color:var(--muted); font-size:15px; line-height:1.45}
 .hero-visual{position:relative; z-index:0; min-width:0}
 .hero-visual::before{
   content:""; position:absolute; z-index:-1; top:-18px; right:-18px;
@@ -284,9 +283,9 @@ button{color:inherit}
 
 /* ── Услуги ───────────────────────────────────────────────── */
 .services{background:var(--surface); border-top:1px solid var(--line-soft); border-bottom:1px solid var(--line-soft)}
-.services-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px}
+.services-grid{display:flex; flex-wrap:wrap; justify-content:center; gap:24px}
 .service-card{
-  display:flex; flex-direction:column; min-width:0;
+  display:flex; flex-direction:column; min-width:0; flex:0 1 calc((100% - 48px)/3);
   padding:12px 12px 26px; border-radius:22px;
   background:var(--white); border:1px solid var(--line-soft);
   color:inherit; text-decoration:none;
@@ -310,23 +309,6 @@ button{color:inherit}
 .service-body h3{margin-top:8px; font-size:clamp(23px,2vw,27px); line-height:1.16; font-weight:600; letter-spacing:-.012em}
 .service-body p{margin-top:9px; font-size:16px; line-height:1.48; color:var(--slate)}
 
-.service-cta{
-  position:relative; isolation:isolate; overflow:hidden;
-  display:flex; flex-direction:column; justify-content:space-between; gap:30px;
-  min-height:100%; padding:30px 30px 28px; border-radius:22px;
-  background:linear-gradient(155deg,#112B3E 0%,var(--navy) 72%);
-  color:var(--on-dark);
-}
-.service-cta::after{
-  content:""; position:absolute; z-index:-1; right:-70px; bottom:-90px;
-  width:260px; height:260px; border-radius:50%;
-  background:radial-gradient(closest-side,rgba(242,182,50,.24),rgba(242,182,50,0));
-}
-.service-cta-k{font-size:13px; line-height:1.3; font-weight:600; letter-spacing:.15em; text-transform:uppercase; color:var(--amber)}
-.service-cta h3{margin-top:18px; font-size:clamp(30px,2.7vw,38px); line-height:1.1; font-weight:650; letter-spacing:-.02em; color:var(--on-dark)}
-.service-cta-text{margin-top:14px; max-width:330px; font-size:16px; line-height:1.5; color:rgba(247,243,234,.7)}
-.service-cta .text-link{margin-top:6px}
-
 /* ── Почему нам доверяют ──────────────────────────────────── */
 .trust{
   overflow:hidden; color:var(--on-dark);
@@ -342,11 +324,12 @@ button{color:inherit}
   color:var(--on-dark);
 }
 .trust-lead{max-width:405px; padding-bottom:8px; color:rgba(247,243,234,.68); font-size:clamp(16.5px,1.35vw,19px); line-height:1.56}
-.trust-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 38px}
+.trust-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0 32px}
 .trust-item{padding:24px 0 30px; border-top:1px solid rgba(247,243,234,.18)}
 .trust-num{font-size:13px; line-height:1; font-weight:600; letter-spacing:.16em; color:var(--amber)}
-.trust-item h3{margin-top:34px; font-size:clamp(23px,2vw,28px); line-height:1.2; font-weight:600; letter-spacing:-.01em; color:var(--on-dark); text-wrap:balance}
-.trust-item p{margin-top:10px; max-width:335px; font-size:16.5px; line-height:1.55; color:rgba(247,243,234,.67)}
+.trust-item h3{margin-top:30px; font-size:clamp(22px,1.8vw,26px); line-height:1.2; font-weight:600; letter-spacing:-.015em; color:var(--on-dark); text-wrap:balance}
+.trust-item p{margin-top:10px; max-width:300px; font-size:16.5px; line-height:1.55; color:rgba(247,243,234,.67)}
+.trust-foot{margin-top:8px; padding-top:22px; border-top:1px solid rgba(247,243,234,.18); color:rgba(247,243,234,.62); font-size:16px; line-height:1.5}
 
 /* ── Отзывы и документы ───────────────────────────────────── */
 .reviews{background:var(--surface)}
@@ -520,7 +503,8 @@ button{color:inherit}
   .section-head,.trust-head{flex-direction:column; align-items:flex-start; gap:16px}
   .trust-head{display:flex}
   .section-side,.trust-lead{max-width:640px; padding-bottom:0}
-  .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .service-card{flex-basis:calc((100% - 24px)/2)}
+  .trust-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:980px){
   .proof-layout,.contact-grid{grid-template-columns:1fr}
@@ -548,13 +532,13 @@ button{color:inherit}
   .mobile-menu{inset:72px 0 0}
 }
 @media (max-width:680px){
-  .services-grid{grid-template-columns:1fr}
+  .service-card{flex-basis:100%}
   .service-body h3{font-size:25px}
-  .service-cta{min-height:0; gap:26px; padding:28px 26px 26px}
   .trust-grid{grid-template-columns:1fr}
   .trust-item{padding:20px 0 24px}
   .trust-item h3{margin-top:16px}
   .trust-item p{max-width:560px}
+  .trust-foot{font-size:15px}
   .docs-card{padding:28px 25px}
   .docs-list li{gap:13px}
   .quote-card blockquote{font-size:24px}
@@ -575,7 +559,6 @@ button{color:inherit}
   .hero-actions{margin-top:28px; gap:20px}
   .hero-actions .btn{width:100%; min-height:58px; padding:16px 22px; font-size:17px}
   .hero-actions .text-link{font-size:16px}
-  .hero-note{font-size:14px}
   .hero-photo{border-radius:22px}
   .hero-visual::before{width:104px; height:104px; top:-12px; right:-12px; border-radius:26px}
   .hero-proof{margin:-38px 12px 0; padding:16px 14px 15px; border-radius:18px}
@@ -587,7 +570,6 @@ button{color:inherit}
   .section-side{font-size:16px}
   .service-card{padding:10px 10px 22px}
   .service-body{padding:16px 10px 0}
-  .service-cta{border-radius:22px}
   .trust-head h2{font-size:clamp(35px,9.5vw,46px)}
   .trust-lead{font-size:16px}
   .quote-card{padding:26px 22px 28px; border-radius:22px}

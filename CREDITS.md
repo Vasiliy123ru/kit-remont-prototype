@@ -1,17 +1,21 @@
 # Изображения и шрифты прототипа
 
-Все фотографии — стоковые, свободные для коммерческого использования по лицензии Pexels
-(<https://www.pexels.com/license/>). Для прототипа они обрезаны и немного тонированы.
-Это временные изображения — после согласования их заменят реальные фото объектов заказчика.
+Изображения в прототипе — иллюстративные и временные. Они не являются фотографиями реальных
+объектов, сотрудников или выполненных работ заказчика. Перед публикацией их нужно заменить
+реальными материалами.
 
-| Файл | Автор | Оригинал |
+| Файл | Источник | Примечание |
 |---|---|---|
-| `assets/img/site-hero.jpg` | SHOX ART | [Modern Residential Complex with Garden View](https://www.pexels.com/photo/modern-residential-complex-with-garden-view-34360415/) |
-| `assets/img/site-facade.jpg` | Memory Lane | [Charming Berlin Apartments with Flowering Balconies](https://www.pexels.com/photo/charming-berlin-apartments-with-flowering-balconies-38772822/) |
-| `assets/img/site-hall.jpg` | Max Vakhtbovych | [Staircase with Railing in Modern Building](https://www.pexels.com/photo/staircase-with-railing-in-modern-building-7031844/) |
-| `assets/img/site-roof.jpg` | Bulat843 | [Roofer Applying Waterproof Membrane to Flat Roof](https://www.pexels.com/photo/roofer-applying-waterproof-membrane-to-flat-roof-39238328/) |
-| `assets/img/site-entrance.jpg` | ready made | [Brown Brick Building Beside Concrete Staircase](https://www.pexels.com/photo/brown-brick-building-beside-concrete-staircase-3964578/) |
-| `assets/img/site-blind-area.jpg` | Volker Thimm | [A Modern Apartment Building with a Green Lawn](https://www.pexels.com/photo/a-modern-apartment-building-with-a-green-lawn-27307398/) |
+| `assets/img/site-hero.jpg` | Сгенерировано FLUX.1-schnell (Black Forest Labs) через публичное демо на Hugging Face | Инженер во дворе многоквартирного дома; изображение сгенерировано ИИ |
+| `assets/img/site-facade.jpg` | Сгенерировано FLUX.1-schnell (Black Forest Labs) через публичное демо на Hugging Face | Обновлённый фасад девятиэтажного дома; изображение сгенерировано ИИ |
+| `assets/img/site-hall.jpg` | Сгенерировано SANA (NVIDIA) через бесплатный Pollinations Classic | Лестничная клетка после ремонта; водяной знак сервиса обрезан |
+| `assets/img/site-entrance.jpg` | Сгенерировано SANA (NVIDIA) через бесплатный Pollinations Classic | Входная группа жилого дома; водяной знак сервиса обрезан |
+| `assets/img/site-blind-area.jpg` | Сгенерировано SANA (NVIDIA) через бесплатный Pollinations Classic | Отмостка вдоль цоколя; водяной знак сервиса обрезан |
+| `assets/img/site-roof.jpg` | Bulat843 / Pexels, лицензия Pexels | [Roofer Applying Waterproof Membrane to Flat Roof](https://www.pexels.com/photo/roofer-applying-waterproof-membrane-to-flat-roof-39238328/), кадр обрезан и приглушён по цвету |
+
+Лицензия Pexels: <https://www.pexels.com/license/>.
+FLUX.1-schnell: <https://huggingface.co/black-forest-labs/FLUX.1-schnell> (Apache-2.0).
+Промпты и скрипты генерации — в `_работа/gen_flux.py`, `_работа/gen_batch2.py`, `_работа/finalize_images.py`.
 
 Шрифт **Onest** распространяется по лицензии SIL Open Font License 1.1
 (<https://fonts.google.com/specimen/Onest>). Текст лицензии — `assets/fonts/OFL.txt`.
